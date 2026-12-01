@@ -1,0 +1,745 @@
+{
+  "settings": {
+    "societyName": "The Wave Residents Welfare Association",
+    "city": "Raipur, CG",
+    "defaultRate": 2200,
+    "lateFee": 200,
+    "floors": 6,
+    "paymentInfo": {
+      "upiId": "wave.rwa@sbi",
+      "qrDataUrl": "",
+      "accountName": "The Wave Residents Welfare Association",
+      "bankName": "State Bank of India",
+      "branch": "Main Branch, Raipur",
+      "accountNo": "30981234567",
+      "ifsc": "SBIN0000461"
+    },
+    "syncUrl": "https://console.firebase.google.com/project/wave-society-site/database/wave-society-site-default-rtdb/data/~2F"
+  },
+  "committeeMembers": [
+    {
+      "id": "cm1",
+      "name": "Rajesh Sharma",
+      "designation": "President",
+      "phone": "98261-10037",
+      "email": "rajesh.101@wave.in",
+      "password": "wave123"
+    },
+    {
+      "id": "cm2",
+      "name": "Amitabh Tiwari",
+      "designation": "Secretary",
+      "phone": "98261-10111",
+      "email": "amitabh.103@wave.in",
+      "password": "wave123"
+    },
+    {
+      "id": "cm3",
+      "name": "Neha Agrawal",
+      "designation": "Treasurer",
+      "phone": "98261-10148",
+      "email": "neha.104@wave.in",
+      "password": "wave123"
+    },
+    {
+      "id": "cm4",
+      "name": "Harish Chauhan",
+      "designation": "Joint Secretary",
+      "phone": "98266-10851",
+      "email": "harish.603@wave.in",
+      "password": "wave123"
+    },
+    {
+      "id": "cm_hwro3w54i",
+      "name": "k shriram",
+      "designation": "admin",
+      "phone": "9407986180",
+      "email": "kshriram12@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "residents": [
+    {
+      "id": "r101",
+      "flat": "101",
+      "floor": "Floor 1",
+      "bhk": "2 BHK",
+      "name": "Rajesh Sharma",
+      "phone": "98261-1037",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1101",
+      "email": "rajesh.101@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": [
+        {
+          "name": "Aarav Sharma",
+          "relation": "Son",
+          "dob": "12-01"
+        }
+      ]
+    },
+    {
+      "id": "r102",
+      "flat": "102",
+      "floor": "Floor 1",
+      "bhk": "2 BHK",
+      "name": "Priya Verma",
+      "phone": "98261-1074",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1102",
+      "email": "priya.102@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r103",
+      "flat": "103",
+      "floor": "Floor 1",
+      "bhk": "3 BHK",
+      "name": "Amitabh Tiwari",
+      "phone": "98261-1111",
+      "type": "Tenant",
+      "ownerName": "Flat 103 Owner",
+      "ownerPhone": "98271-2057",
+      "members": 4,
+      "vehicle": "CG-04-TW-1103",
+      "email": "amitabh.103@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r104",
+      "flat": "104",
+      "floor": "Floor 1",
+      "bhk": "3 BHK",
+      "name": "Neha Agrawal",
+      "phone": "98261-1148",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1104",
+      "email": "neha.104@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r201",
+      "flat": "201",
+      "floor": "Floor 2",
+      "bhk": "2 BHK",
+      "name": "Sandeep Patel",
+      "phone": "98262-1185",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1201",
+      "email": "sandeep.201@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r202",
+      "flat": "202",
+      "floor": "Floor 2",
+      "bhk": "2 BHK",
+      "name": "Kavita Joshi",
+      "phone": "98262-1222",
+      "type": "Tenant",
+      "ownerName": "Flat 202 Owner",
+      "ownerPhone": "98272-2114",
+      "members": 3,
+      "vehicle": "CG-04-TW-1202",
+      "email": "kavita.202@wave.in",
+      "password": "member123",
+      "anniversary": "12-01",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r203",
+      "flat": "203",
+      "floor": "Floor 2",
+      "bhk": "3 BHK",
+      "name": "Manoj Deshmukh",
+      "phone": "98262-1259",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1203",
+      "email": "manoj.203@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r204",
+      "flat": "204",
+      "floor": "Floor 2",
+      "bhk": "3 BHK",
+      "name": "k shriram",
+      "phone": "9407986180",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 5,
+      "vehicle": "-",
+      "email": "kshriram12@gmail.com",
+      "password": "12345",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r301",
+      "flat": "301",
+      "floor": "Floor 3",
+      "bhk": "2 BHK",
+      "name": "Vivek Kulkarni",
+      "phone": "98263-1333",
+      "type": "Tenant",
+      "ownerName": "Flat 301 Owner",
+      "ownerPhone": "98273-2171",
+      "members": 3,
+      "vehicle": "CG-04-TW-1301",
+      "email": "vivek.301@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r302",
+      "flat": "302",
+      "floor": "Floor 3",
+      "bhk": "2 BHK",
+      "name": "Anjali Mehta",
+      "phone": "98263-1370",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1302",
+      "email": "anjali.302@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r303",
+      "flat": "303",
+      "floor": "Floor 3",
+      "bhk": "3 BHK",
+      "name": "Rohit Gupta",
+      "phone": "98263-1407",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1303",
+      "email": "rohit.303@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r304",
+      "flat": "304",
+      "floor": "Floor 3",
+      "bhk": "3 BHK",
+      "name": "Pooja Singh",
+      "phone": "98263-1444",
+      "type": "Tenant",
+      "ownerName": "Flat 304 Owner",
+      "ownerPhone": "98273-2228",
+      "members": 4,
+      "vehicle": "CG-04-TW-1304",
+      "email": "pooja.304@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r401",
+      "flat": "401",
+      "floor": "Floor 4",
+      "bhk": "2 BHK",
+      "name": "Deepak Mishra",
+      "phone": "98264-1481",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1401",
+      "email": "deepak.401@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r402",
+      "flat": "402",
+      "floor": "Floor 4",
+      "bhk": "2 BHK",
+      "name": "Meera Iyer",
+      "phone": "98264-1518",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1402",
+      "email": "meera.402@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r403",
+      "flat": "403",
+      "floor": "Floor 4",
+      "bhk": "3 BHK",
+      "name": "Arjun Rao",
+      "phone": "98264-1555",
+      "type": "Tenant",
+      "ownerName": "Flat 403 Owner",
+      "ownerPhone": "98274-2285",
+      "members": 4,
+      "vehicle": "CG-04-TW-1403",
+      "email": "arjun.403@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r404",
+      "flat": "404",
+      "floor": "Floor 4",
+      "bhk": "3 BHK",
+      "name": "Shalini Dubey",
+      "phone": "98264-1592",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1404",
+      "email": "shalini.404@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r501",
+      "flat": "501",
+      "floor": "Floor 5",
+      "bhk": "2 BHK",
+      "name": "Nikhil Jain",
+      "phone": "98265-1629",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1501",
+      "email": "nikhil.501@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r502",
+      "flat": "502",
+      "floor": "Floor 5",
+      "bhk": "2 BHK",
+      "name": "Ritu Malhotra",
+      "phone": "98265-1666",
+      "type": "Tenant",
+      "ownerName": "Flat 502 Owner",
+      "ownerPhone": "98275-2342",
+      "members": 3,
+      "vehicle": "CG-04-TW-1502",
+      "email": "ritu.502@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r503",
+      "flat": "503",
+      "floor": "Floor 5",
+      "bhk": "3 BHK",
+      "name": "Suresh Menon",
+      "phone": "98265-1703",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1503",
+      "email": "suresh.503@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r504",
+      "flat": "504",
+      "floor": "Floor 5",
+      "bhk": "3 BHK",
+      "name": "Kiran Kapoor",
+      "phone": "98265-1740",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1504",
+      "email": "kiran.504@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r601",
+      "flat": "601",
+      "floor": "Floor 6",
+      "bhk": "2 BHK",
+      "name": "Prakash Bansal",
+      "phone": "98266-1777",
+      "type": "Tenant",
+      "ownerName": "Flat 601 Owner",
+      "ownerPhone": "98276-2399",
+      "members": 3,
+      "vehicle": "CG-04-TW-1601",
+      "email": "prakash.601@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r602",
+      "flat": "602",
+      "floor": "Floor 6",
+      "bhk": "2 BHK",
+      "name": "Divya Saxena",
+      "phone": "98266-1814",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 3,
+      "vehicle": "CG-04-TW-1602",
+      "email": "divya.602@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r603",
+      "flat": "603",
+      "floor": "Floor 6",
+      "bhk": "3 BHK",
+      "name": "Harish Chauhan",
+      "phone": "98266-1851",
+      "type": "Owner",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 4,
+      "vehicle": "CG-04-TW-1603",
+      "email": "harish.603@wave.in",
+      "password": "member123",
+      "anniversary": "",
+      "familyBirthdays": []
+    },
+    {
+      "id": "r604",
+      "flat": "604",
+      "floor": "Floor 6",
+      "bhk": "3 BHK",
+      "name": "Vacant Flat",
+      "phone": "-",
+      "type": "Vacant",
+      "ownerName": "",
+      "ownerPhone": "",
+      "members": 0,
+      "vehicle": "-",
+      "email": "-",
+      "password": "",
+      "anniversary": "",
+      "familyBirthdays": []
+    }
+  ],
+  "bills": [
+    {
+      "id": "b1",
+      "flat": "101",
+      "resident": "Rajesh Sharma",
+      "month": "2026-12",
+      "amount": 2200,
+      "status": "Paid",
+      "paidDate": "2026-12-01",
+      "mode": "UPI"
+    },
+    {
+      "id": "b2",
+      "flat": "102",
+      "resident": "Priya Verma",
+      "month": "2026-12",
+      "amount": 2200,
+      "status": "Pending",
+      "paidDate": "",
+      "mode": ""
+    },
+    {
+      "id": "b3",
+      "flat": "103",
+      "resident": "Amitabh Tiwari",
+      "month": "2026-12",
+      "amount": 2200,
+      "status": "Paid",
+      "paidDate": "2026-12-01",
+      "mode": "Bank Transfer"
+    },
+    {
+      "id": "b4",
+      "flat": "201",
+      "resident": "Sandeep Patel",
+      "month": "2026-12",
+      "amount": 2200,
+      "status": "Overdue",
+      "paidDate": "",
+      "mode": ""
+    },
+    {
+      "id": "b5",
+      "flat": "303",
+      "resident": "Rohit Gupta",
+      "month": "2026-12",
+      "amount": 2200,
+      "status": "Paid",
+      "paidDate": "2026-12-01",
+      "mode": "UPI"
+    }
+  ],
+  "balanceSheets": [
+    {
+      "month": "2026-12",
+      "openingBalance": 145000,
+      "uploadedFile": "",
+      "entries": [
+        {
+          "id": "bs1",
+          "type": "Income",
+          "category": "Maintenance Collection",
+          "description": "Monthly maintenance dues received",
+          "amount": 6600,
+          "date": "2026-12-01"
+        },
+        {
+          "id": "bs2",
+          "type": "Expense",
+          "category": "Security Staff",
+          "description": "Monthly security guard agency",
+          "amount": 18000,
+          "date": "2026-12-01"
+        },
+        {
+          "id": "bs3",
+          "type": "Expense",
+          "category": "Housekeeping & Waste",
+          "description": "Common area cleaning & garbage",
+          "amount": 8500,
+          "date": "2026-12-01"
+        },
+        {
+          "id": "bs4",
+          "type": "Expense",
+          "category": "Common Electricity",
+          "description": "Lift, corridor & pump electricity",
+          "amount": 6200,
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "complaints": [
+    {
+      "id": "c1",
+      "flat": "102",
+      "title": "Kitchen sink pipe leakage",
+      "category": "Plumbing",
+      "priority": "High",
+      "status": "Open",
+      "date": "2026-12-01",
+      "note": "Plumber scheduled for 5 PM."
+    },
+    {
+      "id": "c2",
+      "flat": "203",
+      "title": "Corridor LED light flickering",
+      "category": "Electrical",
+      "priority": "Medium",
+      "status": "In Progress",
+      "date": "2026-12-01",
+      "note": "Electrician replacing driver."
+    },
+    {
+      "id": "c3",
+      "flat": "401",
+      "title": "Main lift fan noisy",
+      "category": "Lift",
+      "priority": "Low",
+      "status": "Resolved",
+      "date": "2026-12-01",
+      "note": "Serviced and lubricated."
+    }
+  ],
+  "visitors": [
+    {
+      "id": "v1",
+      "name": "Ramesh Courier",
+      "phone": "91112-34098",
+      "flat": "101",
+      "purpose": "Delivery",
+      "vehicle": "Two-Wheeler",
+      "inTime": "10:15 AM",
+      "outTime": "10:25 AM",
+      "status": "Checked Out"
+    },
+    {
+      "id": "v2",
+      "name": "Vikram Singh",
+      "phone": "98930-55120",
+      "flat": "204",
+      "purpose": "Guest",
+      "vehicle": "CG-04-MN-8821",
+      "inTime": "06:40 PM",
+      "outTime": "",
+      "status": "Inside"
+    }
+  ],
+  "amenities": [
+    {
+      "id": "am1",
+      "name": "Clubhouse Hall",
+      "cap": "60 Guests",
+      "fee": "₹0 / Free for Members"
+    },
+    {
+      "id": "am2",
+      "name": "Terrace / Open Lawn",
+      "cap": "80 Guests",
+      "fee": "₹0 / Free for Members"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk1",
+      "amenity": "Clubhouse Hall",
+      "flat": "101",
+      "resident": "Rajesh Sharma",
+      "date": "2026-12-01",
+      "slot": "06:00 PM - 09:00 PM",
+      "status": "Confirmed",
+      "purpose": "Birthday Gathering"
+    }
+  ],
+  "notices": [
+    {
+      "id": "n1",
+      "title": "Water Tank Cleaning Drive",
+      "category": "Maintenance",
+      "date": "2026-12-01",
+      "pinned": true,
+      "body": "Overhead tanks in Wing A & B will be cleaned this Sunday from 10:00 AM to 2:00 PM. Please store water in advance."
+    },
+    {
+      "id": "n2",
+      "title": "Annual General Meeting (AGM)",
+      "category": "Event",
+      "date": "2026-12-01",
+      "pinned": false,
+      "body": "All flat owners are invited to the AGM at the Clubhouse on the 1st of next month at 11:00 AM."
+    }
+  ],
+  "polls": [
+    {
+      "id": "p1",
+      "question": "Should we install EV charging points in Basement Parking?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Yes, install 4 shared chargers",
+          "votes": 18
+        },
+        {
+          "id": "o2",
+          "text": "Yes, but only 2 for now",
+          "votes": 7
+        },
+        {
+          "id": "o3",
+          "text": "No, not needed yet",
+          "votes": 3
+        }
+      ]
+    }
+  ],
+  "legalDocs": {
+    "regNumber": "CG-RWA-2026-0412",
+    "regDate": "2026-12-01",
+    "authority": "Registrar of Firms & Societies, Chhattisgarh",
+    "summary": "1. Monthly maintenance is due by the 10th of each month.\n2. Quiet hours are observed from 10:30 PM to 6:00 AM.\n3. Common areas and parking slots are strictly for registered resident vehicles.\n4. Tenants must submit police verification & owner details to the Managing Committee.",
+    "certName": "",
+    "certDataUrl": "",
+    "bylawsName": "",
+    "bylawsDataUrl": ""
+  },
+  "customPages": [
+    {
+      "id": "pg1",
+      "title": "Society Cultural & Community Events",
+      "category": "Events Gallery",
+      "date": "2026-12-01",
+      "body": "Highlights, celebrations, and photo memories from The Wave Residents Welfare Association gatherings. Committee members can add new pages and upload event pictures anytime.",
+      "photos": []
+    }
+  ],
+  "importantDocs": [
+    {
+      "id": "doc1",
+      "title": "Society Maintenance & Security Guidelines",
+      "category": "Important Information",
+      "date": "2026-12-01",
+      "notes": "Standard operating instructions for domestic help gate pass, garbage segregation, and visitor parking.",
+      "fileName": "",
+      "fileDataUrl": ""
+    }
+  ],
+  "statutoryForms": [
+    {
+      "id": "frm1",
+      "title": "Application for Prior Approval — Sub-letting / Tenancy",
+      "category": "Statutory Form",
+      "date": "2026-12-01",
+      "instructions": "Owners must submit this undertaking along with tenant ID proof and police verification before handing over flat keys.",
+      "fileName": "",
+      "fileDataUrl": ""
+    },
+    {
+      "id": "frm2",
+      "title": "No Objection / Interior Renovation Request Form",
+      "category": "Statutory Form",
+      "date": "2026-12-01",
+      "instructions": "Submit at least 7 days prior to starting any civil, plumbing, or electrical work inside a flat.",
+      "fileName": "",
+      "fileDataUrl": ""
+    }
+  ],
+  "_lastUpdated": 1796129708850
+}
